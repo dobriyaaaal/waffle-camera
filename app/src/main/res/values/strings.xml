@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Waffle Camera</string>
+    <string name="permission_rationale">Waffle Camera needs access to your camera and microphone to capture photos and videos.</string>
+    <string name="permission_grant">Grant permissions</string>
+    <string name="permission_settings">Open settings</string>
+</resources>

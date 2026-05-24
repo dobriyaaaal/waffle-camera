@@ -1,0 +1,198 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="io.github.amandobriyal.wafflecamera.debug"
+4    android:versionCode="1"
+5    android:versionName="0.1.0-alpha01" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="34"
+9        android:targetSdkVersion="36" />
+10
+11    <uses-feature android:name="android.hardware.camera.any" />
+11-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:4:5-64
+11-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:4:19-61
+12    <uses-feature
+12-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:5:5-95
+13        android:name="android.hardware.camera.autofocus"
+13-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:5:19-67
+14        android:required="false" />
+14-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:5:68-92
+15
+16    <uses-permission android:name="android.permission.CAMERA" />
+16-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:7:5-65
+16-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:7:22-62
+17    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+17-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:8:5-71
+17-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:8:22-68
+18
+19    <queries>
+19-->[androidx.camera:camera-extensions:1.4.1] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/d5ac2ff6e5a49d6631725bd0bfd407e2/transformed/camera-extensions-1.4.1/AndroidManifest.xml:22:5-26:15
+20        <intent>
+20-->[androidx.camera:camera-extensions:1.4.1] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/d5ac2ff6e5a49d6631725bd0bfd407e2/transformed/camera-extensions-1.4.1/AndroidManifest.xml:23:9-25:18
+21            <action android:name="androidx.camera.extensions.action.VENDOR_ACTION" />
+21-->[androidx.camera:camera-extensions:1.4.1] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/d5ac2ff6e5a49d6631725bd0bfd407e2/transformed/camera-extensions-1.4.1/AndroidManifest.xml:24:13-86
+21-->[androidx.camera:camera-extensions:1.4.1] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/d5ac2ff6e5a49d6631725bd0bfd407e2/transformed/camera-extensions-1.4.1/AndroidManifest.xml:24:21-83
+22        </intent>
+23    </queries>
+24
+25    <permission
+25-->[androidx.core:core:1.15.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/d28d0e3f647c5a1007c479d73c51f6f4/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+26        android:name="io.github.amandobriyal.wafflecamera.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+26-->[androidx.core:core:1.15.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/d28d0e3f647c5a1007c479d73c51f6f4/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+27        android:protectionLevel="signature" />
+27-->[androidx.core:core:1.15.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/d28d0e3f647c5a1007c479d73c51f6f4/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+28
+29    <uses-permission android:name="io.github.amandobriyal.wafflecamera.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+29-->[androidx.core:core:1.15.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/d28d0e3f647c5a1007c479d73c51f6f4/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+29-->[androidx.core:core:1.15.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/d28d0e3f647c5a1007c479d73c51f6f4/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+30
+31    <application
+31-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:10:5-35:19
+32        android:name="io.github.amandobriyal.wafflecamera.WaffleCameraApp"
+32-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:11:9-40
+33        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+33-->[androidx.core:core:1.15.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/d28d0e3f647c5a1007c479d73c51f6f4/transformed/core-1.15.0/AndroidManifest.xml:28:18-86
+34        android:debuggable="true"
+35        android:extractNativeLibs="false"
+36        android:icon="@mipmap/ic_launcher"
+36-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:13:9-43
+37        android:label="Waffle Camera"
+37-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:12:9-38
+38        android:roundIcon="@mipmap/ic_launcher_round"
+38-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:14:9-54
+39        android:supportsRtl="true"
+39-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:16:9-35
+40        android:theme="@style/Theme.WaffleCamera" >
+40-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:15:9-50
+41        <activity
+41-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:18:9-33:20
+42            android:name="io.github.amandobriyal.wafflecamera.MainActivity"
+42-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:19:13-41
+43            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode"
+43-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:21:13-94
+44            android:exported="true"
+44-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:20:13-36
+45            android:screenOrientation="portrait"
+45-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:22:13-49
+46            android:theme="@style/Theme.WaffleCamera" >
+46-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:23:13-54
+47            <intent-filter>
+47-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:24:13-27:29
+48                <action android:name="android.intent.action.MAIN" />
+48-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:25:17-69
+48-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:25:25-66
+49
+50                <category android:name="android.intent.category.LAUNCHER" />
+50-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:26:17-77
+50-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:26:27-74
+51            </intent-filter>
+52            <intent-filter>
+52-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:29:13-32:29
+53                <action android:name="android.media.action.STILL_IMAGE_CAMERA" />
+53-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:30:17-82
+53-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:30:25-79
+54
+55                <category android:name="android.intent.category.DEFAULT" />
+55-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:31:17-76
+55-->/Users/amandobriyal/Projects/waffle-camera/app/src/main/AndroidManifest.xml:31:27-73
+56            </intent-filter>
+57        </activity>
+58
+59        <uses-library
+59-->[androidx.camera:camera-extensions:1.4.1] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/d5ac2ff6e5a49d6631725bd0bfd407e2/transformed/camera-extensions-1.4.1/AndroidManifest.xml:29:9-31:40
+60            android:name="androidx.camera.extensions.impl"
+60-->[androidx.camera:camera-extensions:1.4.1] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/d5ac2ff6e5a49d6631725bd0bfd407e2/transformed/camera-extensions-1.4.1/AndroidManifest.xml:30:13-59
+61            android:required="false" />
+61-->[androidx.camera:camera-extensions:1.4.1] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/d5ac2ff6e5a49d6631725bd0bfd407e2/transformed/camera-extensions-1.4.1/AndroidManifest.xml:31:13-37
+62
+63        <service
+63-->[androidx.camera:camera-camera2:1.4.1] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/21b3146e4d12e80c0563c951d6f74486/transformed/camera-camera2-1.4.1/AndroidManifest.xml:24:9-33:19
+64            android:name="androidx.camera.core.impl.MetadataHolderService"
+64-->[androidx.camera:camera-camera2:1.4.1] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/21b3146e4d12e80c0563c951d6f74486/transformed/camera-camera2-1.4.1/AndroidManifest.xml:25:13-75
+65            android:enabled="false"
+65-->[androidx.camera:camera-camera2:1.4.1] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/21b3146e4d12e80c0563c951d6f74486/transformed/camera-camera2-1.4.1/AndroidManifest.xml:26:13-36
+66            android:exported="false" >
+66-->[androidx.camera:camera-camera2:1.4.1] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/21b3146e4d12e80c0563c951d6f74486/transformed/camera-camera2-1.4.1/AndroidManifest.xml:27:13-37
+67            <meta-data
+67-->[androidx.camera:camera-camera2:1.4.1] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/21b3146e4d12e80c0563c951d6f74486/transformed/camera-camera2-1.4.1/AndroidManifest.xml:30:13-32:89
+68                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+68-->[androidx.camera:camera-camera2:1.4.1] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/21b3146e4d12e80c0563c951d6f74486/transformed/camera-camera2-1.4.1/AndroidManifest.xml:31:17-103
+69                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+69-->[androidx.camera:camera-camera2:1.4.1] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/21b3146e4d12e80c0563c951d6f74486/transformed/camera-camera2-1.4.1/AndroidManifest.xml:32:17-86
+70        </service>
+71
+72        <activity
+72-->[androidx.compose.ui:ui-tooling-android:1.7.7] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/e3ef947408fa429a29883c663f504b05/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+73            android:name="androidx.compose.ui.tooling.PreviewActivity"
+73-->[androidx.compose.ui:ui-tooling-android:1.7.7] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/e3ef947408fa429a29883c663f504b05/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+74            android:exported="true" />
+74-->[androidx.compose.ui:ui-tooling-android:1.7.7] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/e3ef947408fa429a29883c663f504b05/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+75
+76        <provider
+76-->[androidx.emoji2:emoji2:1.3.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/200a3171ece3e91dd4739333bb7ba5f1/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+77            android:name="androidx.startup.InitializationProvider"
+77-->[androidx.emoji2:emoji2:1.3.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/200a3171ece3e91dd4739333bb7ba5f1/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+78            android:authorities="io.github.amandobriyal.wafflecamera.debug.androidx-startup"
+78-->[androidx.emoji2:emoji2:1.3.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/200a3171ece3e91dd4739333bb7ba5f1/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+79            android:exported="false" >
+79-->[androidx.emoji2:emoji2:1.3.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/200a3171ece3e91dd4739333bb7ba5f1/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+80            <meta-data
+80-->[androidx.emoji2:emoji2:1.3.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/200a3171ece3e91dd4739333bb7ba5f1/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+81                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+81-->[androidx.emoji2:emoji2:1.3.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/200a3171ece3e91dd4739333bb7ba5f1/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+82                android:value="androidx.startup" />
+82-->[androidx.emoji2:emoji2:1.3.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/200a3171ece3e91dd4739333bb7ba5f1/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+83            <meta-data
+83-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/a0aeb1aeb77e012af6a997d88d99d3da/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+84                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+84-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/a0aeb1aeb77e012af6a997d88d99d3da/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+85                android:value="androidx.startup" />
+85-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/a0aeb1aeb77e012af6a997d88d99d3da/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+86            <meta-data
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/77c833fbcad622ff5e7e72f3ab2144be/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+87                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+87-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/77c833fbcad622ff5e7e72f3ab2144be/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+88                android:value="androidx.startup" />
+88-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/77c833fbcad622ff5e7e72f3ab2144be/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+89        </provider>
+90
+91        <receiver
+91-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/77c833fbcad622ff5e7e72f3ab2144be/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+92            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+92-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/77c833fbcad622ff5e7e72f3ab2144be/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+93            android:directBootAware="false"
+93-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/77c833fbcad622ff5e7e72f3ab2144be/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+94            android:enabled="true"
+94-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/77c833fbcad622ff5e7e72f3ab2144be/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+95            android:exported="true"
+95-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/77c833fbcad622ff5e7e72f3ab2144be/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+96            android:permission="android.permission.DUMP" >
+96-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/77c833fbcad622ff5e7e72f3ab2144be/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+97            <intent-filter>
+97-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/77c833fbcad622ff5e7e72f3ab2144be/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+98                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+98-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/77c833fbcad622ff5e7e72f3ab2144be/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+98-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/77c833fbcad622ff5e7e72f3ab2144be/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+99            </intent-filter>
+100            <intent-filter>
+100-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/77c833fbcad622ff5e7e72f3ab2144be/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+101                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+101-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/77c833fbcad622ff5e7e72f3ab2144be/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+101-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/77c833fbcad622ff5e7e72f3ab2144be/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+102            </intent-filter>
+103            <intent-filter>
+103-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/77c833fbcad622ff5e7e72f3ab2144be/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+104                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+104-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/77c833fbcad622ff5e7e72f3ab2144be/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+104-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/77c833fbcad622ff5e7e72f3ab2144be/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+105            </intent-filter>
+106            <intent-filter>
+106-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/77c833fbcad622ff5e7e72f3ab2144be/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+107                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+107-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/77c833fbcad622ff5e7e72f3ab2144be/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+107-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/amandobriyal/.gradle/caches/8.11.1/transforms/77c833fbcad622ff5e7e72f3ab2144be/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+108            </intent-filter>
+109        </receiver>
+110    </application>
+111
+112</manifest>

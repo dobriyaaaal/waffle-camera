@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Waffle Camera</string>
+    <string name="permission_grant">Grant permissions</string>
+    <string name="permission_rationale">Waffle Camera needs access to your camera and microphone to capture photos and videos.</string>
+    <string name="permission_settings">Open settings</string>
+    <style name="Theme.WaffleCamera" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowTranslucentNavigation">true</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
